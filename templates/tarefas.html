@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minhas Tarefas</title>
+</head>
+<body>
+  <h1>Tarefas do Matheus</h1>
+  <ul>
+    {% for tarefa in tarefas %}
+      <li>{{ loop.index }} - {{ tarefa }}</li>
+    {% else %}
+      <li>Oba! Você não tem tarefas pendentes hoje.</li>
+    {% endfor %}
+  </ul>
+  <p>Total de tarefas: {{ tarefas | length }}</p>
+  
+</body>
+</html>

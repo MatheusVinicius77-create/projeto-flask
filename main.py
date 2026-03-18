@@ -46,6 +46,22 @@ def perfil():
     }
     return render_template('perfil.html', usuario=usuario_info)
 
+@app.route('/tarefas')
+def tarefas():
+    minhas_tarefas = [
+        "Estudar Python",
+        "Fazer exercícios",
+        "Ler um livro",
+        "Assistir alguns videos de programação",
+        "Praticar programação",
+        "Fazer um projeto",
+        "Ir para academia",
+        "Arrumar a casa",
+        "Estudar para a prova",
+        "Fazer compras"
+    ]
+    return render_template('tarefas.html', tarefas=minhas_tarefas)
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
 
