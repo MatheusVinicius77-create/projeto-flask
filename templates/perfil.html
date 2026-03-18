@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil de {{ usuario.nome }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Perfil do Usuário</h1>
+    <ul>
+        <li><strong>Nome:</strong> {{ usuario.nome }}</li>
+        <li><strong>Idade:</strong> {{ usuario.idade }} anos</li>
+        <li><strong>Profissão:</strong> {{ usuario.profissao }}</li>
+
+    </ul>
+
+    {% if usuario.is_premium %}
+        <div style="background-color: gold; padding: 10px; border-radius: 5px;">
+            <p>⭐ <strong>Membro Premium!</strong> Obrigado por apoiar nosso site.</p>
+        </div>
+    {% else %}
+        <p>Faça o upgrade para Premium para remover os anúncios!</p>
+    {% endif %}
+</body>
+</html>
